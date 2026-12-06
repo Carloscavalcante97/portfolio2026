@@ -27,7 +27,7 @@ const heavy = Barlow_Condensed({
 export const metadata: Metadata = {
   title: "Antônio Cavalcante | Software Engineer",
   description:
-    "Engenheiro de software full-stack na Souv: APIs em NestJS, apps em Next.js e React Native, dados em Python e um pipeline de agentes de IA que reduziu o tempo de correção em ~75%.",
+    "Engenheiro de software full-stack na Souv: APIs em NestJS, apps em Next.js e React Native, dados em Python e um pipeline multi-agente de IA em Claude Code usado diariamente em produção.",
   openGraph: {
     title: "Antônio Cavalcante | Software Engineer",
     description:

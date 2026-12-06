@@ -42,8 +42,21 @@ function WhatsappIcon() {
   );
 }
 
+function FileTextIcon() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+      <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+      <path d="M10 9H8" />
+      <path d="M16 13H8" />
+      <path d="M16 17H8" />
+    </svg>
+  );
+}
+
 export function ContactSection(): React.JSX.Element {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
+  const cvHref = lang === "pt" ? LINKS.cvPt : LINKS.cvEn;
 
   return (
     <section id="contato" className="scroll-mt-14 py-24 md:py-36">
@@ -81,6 +94,10 @@ export function ContactSection(): React.JSX.Element {
             <MagneticButton href={LINKS.whatsapp} external variant="ghost">
               <WhatsappIcon />
               {t.contact.whatsapp}
+            </MagneticButton>
+            <MagneticButton href={cvHref} external variant="ghost">
+              <FileTextIcon />
+              {t.contact.cv}
             </MagneticButton>
           </div>
         </Reveal>

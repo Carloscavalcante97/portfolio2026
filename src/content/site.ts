@@ -6,6 +6,8 @@ export const LINKS = {
   github: "https://github.com/Carloscavalcante97",
   linkedin: "https://www.linkedin.com/in/antonio-dev-/",
   pipelineRepo: "https://github.com/Carloscavalcante97/pipeline-Claude",
+  cvPt: "/cv-pt.pdf",
+  cvEn: "/cv-en.pdf",
 } as const;
 
 /** Título em duas linhas: a 1ª em grotesca pesada, a 2ª em serifa itálica */
@@ -107,14 +109,15 @@ export interface SiteContent {
     email: string;
     github: string;
     linkedin: string;
+    cv: string;
   };
   footer: { madeWith: string };
 }
 
 const OSS_URLS = {
+  flashSales: "https://github.com/Carloscavalcante97/flash-sales",
   stackCli: "https://github.com/Carloscavalcante97/stack-cli",
   portfolio: "https://github.com/Carloscavalcante97/portfolio2026",
-  produtos: "https://github.com/Carloscavalcante97/Gerenciamento-De-Produtos",
 } as const;
 
 export const site: Record<Lang, SiteContent> = {
@@ -313,6 +316,12 @@ export const site: Record<Lang, SiteContent> = {
       ossHeading: "Outros projetos abertos",
       oss: [
         {
+          name: "flash-sales",
+          pitch: "Backend de alta concorrência com reserva atômica via CTE única no PostgreSQL 17 (200 pedidos concorrentes sem mocks) e laboratório A/B de pipelines de IA.",
+          tags: ["NestJS 12", "PostgreSQL 17", "Prisma 7", "Vitest", "Docker"],
+          url: OSS_URLS.flashSales,
+        },
+        {
           name: "stack-cli",
           pitch: "CLI que gera projetos full-stack prontos para trabalho real: auth, validação, health check e infra local.",
           tags: ["NestJS", "Express", "FastAPI", "Next.js", "Docker"],
@@ -323,12 +332,6 @@ export const site: Record<Lang, SiteContent> = {
           pitch: "Este site: Next.js, tipografia editorial e i18n sem dependências, construído com o meu próprio pipeline.",
           tags: ["Next.js", "Tailwind", "Framer Motion"],
           url: OSS_URLS.portfolio,
-        },
-        {
-          name: "Gerenciamento-De-Produtos",
-          pitch: "Monorepo full-stack entregue em um desafio técnico de 2 dias.",
-          tags: ["Java 17", "Spring Boot", "React", "Docker Compose"],
-          url: OSS_URLS.produtos,
         },
       ],
       all: "Ver todos no GitHub",
@@ -341,11 +344,11 @@ export const site: Record<Lang, SiteContent> = {
         {
           role: "Engenheiro de Software Pleno",
           company: "Souv",
-          period: "ago 2026 — hoje",
+          period: "jul 2026 — hoje",
           current: true,
           points: [
             "Responsável técnico por módulos end-to-end em web, mobile, dados e IA.",
-            "Arquitetura e padrões do time, code review e mentoria de devs júniores.",
+            "Arquitetura e padrões do time, code review e mentoria de devs juniores.",
             "Desenhei o desafio técnico do processo seletivo, com bugs plantados, gabarito automatizado e rubrica que avalia até o uso de IA.",
             "CI/CD com GitHub Actions e Docker; deploy em Vercel e VMs Linux (Nginx, SSL).",
           ],
@@ -353,14 +356,14 @@ export const site: Record<Lang, SiteContent> = {
         {
           role: "Engenheiro de Software Júnior",
           company: "Souv",
-          period: "out 2025 — ago 2026",
+          period: "out 2025 — jun 2026",
           points: [
             "APIs REST em NestJS, Firebase e Prisma consumidas por apps web e mobile.",
             "Aplicações em React e Next.js e refatoração contínua visando performance.",
           ],
         },
         {
-          role: "Desenvolvedor Full Stack",
+          role: "Desenvolvedor Full Stack (Projeto)",
           company: "Denzel Eventos",
           period: "jan — mai 2025",
           points: [
@@ -369,10 +372,13 @@ export const site: Record<Lang, SiteContent> = {
           ],
         },
         {
-          role: "Estagiário de Desenvolvimento",
-          company: "Pontes Hotéis",
+          role: "Estagiário de Desenvolvimento de Software",
+          company: "Pontes Hotéis & Resorts",
           period: "jan — out 2025",
-          points: ["Automação de atendimento com chatbots, elevando o CSAT em 15%."],
+          points: [
+            "Automação de atendimento com chatbots, elevando o CSAT em 15%.",
+            "Customização/integração Salesforce, manutenção de sistemas .NET e otimização de SQL Server.",
+          ],
         },
       ],
     },
@@ -395,6 +401,7 @@ export const site: Record<Lang, SiteContent> = {
       email: "Enviar e-mail",
       github: "GitHub",
       linkedin: "LinkedIn",
+      cv: "Baixar CV (PDF)",
     },
     footer: {
       madeWith: "feito com Next.js, entregue pelo meu pipeline de agentes",
@@ -595,6 +602,12 @@ export const site: Record<Lang, SiteContent> = {
       ossHeading: "More open-source work",
       oss: [
         {
+          name: "flash-sales",
+          pitch: "High-concurrency backend with single-statement atomic PostgreSQL 17 CTE reservation (200 concurrent orders, zero mocks) and controlled A/B AI pipeline benchmark.",
+          tags: ["NestJS 12", "PostgreSQL 17", "Prisma 7", "Vitest", "Docker"],
+          url: OSS_URLS.flashSales,
+        },
+        {
           name: "stack-cli",
           pitch: "CLI that scaffolds full-stack projects ready for real work: auth, validation, health check and local infra.",
           tags: ["NestJS", "Express", "FastAPI", "Next.js", "Docker"],
@@ -606,12 +619,6 @@ export const site: Record<Lang, SiteContent> = {
           tags: ["Next.js", "Tailwind", "Framer Motion"],
           url: OSS_URLS.portfolio,
         },
-        {
-          name: "Gerenciamento-De-Produtos",
-          pitch: "Full-stack monorepo delivered in a 2-day technical challenge.",
-          tags: ["Java 17", "Spring Boot", "React", "Docker Compose"],
-          url: OSS_URLS.produtos,
-        },
       ],
       all: "See everything on GitHub",
     },
@@ -621,9 +628,9 @@ export const site: Record<Lang, SiteContent> = {
       current: "now",
       items: [
         {
-          role: "Software Engineer (Mid-level)",
+          role: "Software Engineer",
           company: "Souv",
-          period: "Aug 2026 — now",
+          period: "Jul 2026 — now",
           current: true,
           points: [
             "Technical owner of end-to-end modules across web, mobile, data and AI.",
@@ -633,16 +640,16 @@ export const site: Record<Lang, SiteContent> = {
           ],
         },
         {
-          role: "Software Engineer (Junior)",
+          role: "Junior Software Engineer",
           company: "Souv",
-          period: "Oct 2025 — Aug 2026",
+          period: "Oct 2025 — Jun 2026",
           points: [
             "REST APIs in NestJS, Firebase and Prisma consumed by web and mobile apps.",
             "React and Next.js applications and continuous refactoring for performance.",
           ],
         },
         {
-          role: "Full Stack Developer",
+          role: "Full-Stack Software Engineer (Contract)",
           company: "Denzel Eventos",
           period: "Jan — May 2025",
           points: [
@@ -651,10 +658,13 @@ export const site: Record<Lang, SiteContent> = {
           ],
         },
         {
-          role: "Development Intern",
-          company: "Pontes Hotéis",
+          role: "Software Engineering Intern",
+          company: "Pontes Hotéis & Resorts",
           period: "Jan — Oct 2025",
-          points: ["Customer-service automation with chatbots, raising CSAT by 15%."],
+          points: [
+            "Customer-service automation with chatbots, raising CSAT by 15%.",
+            "Salesforce customizations/integrations, .NET system maintenance and SQL Server query optimization.",
+          ],
         },
       ],
     },
@@ -677,6 +687,7 @@ export const site: Record<Lang, SiteContent> = {
       email: "Send an email",
       github: "GitHub",
       linkedin: "LinkedIn",
+      cv: "Download Resume (PDF)",
     },
     footer: {
       madeWith: "built with Next.js, shipped by my agent pipeline",
